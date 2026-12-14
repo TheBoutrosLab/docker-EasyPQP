@@ -10,6 +10,7 @@ This image is maintained by the Boutros Lab and installs EasyPQP in a dedicated 
 |-----------|---------|
 | EasyPQP | 0.1.59 |
 | pyOpenMS | 3.4.0 |
+| scikit-learn | 1.7.2 |
 | Miniforge | 26.1.1-2 |
 | Ubuntu | 24.04 |
 
