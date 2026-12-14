@@ -8,10 +8,13 @@ ARG CONDA_ENV_PATH
 ARG EASYPQP_VERSION=0.1.59
 # EasyPQP 0.1.59 requires pyOpenMS 3.4.0 for idXML conversion.
 ARG PYOPENMS_VERSION=3.4.0
+# EasyPQP's LOWESS estimator relies on the fallback for missing scikit-learn tags.
+ARG SCIKIT_LEARN_VERSION=1.7.2
 
 RUN mamba create -qy -p "${CONDA_ENV_PATH}" \
     -c conda-forge -c bioconda \
-    "easypqp=${EASYPQP_VERSION}" "pyopenms=${PYOPENMS_VERSION}" && \
+    "easypqp=${EASYPQP_VERSION}" "pyopenms=${PYOPENMS_VERSION}" \
+    "scikit-learn=${SCIKIT_LEARN_VERSION}" && \
     mamba clean -afy
 
 FROM ubuntu:${UBUNTU_VERSION} AS final

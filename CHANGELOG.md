@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
-## [0.1.59] - 2026-11-20
+## [0.1.59] - 2026-12-14
 
 ### Added
 - Install EasyPQP 0.1.59 from Bioconda in a dedicated conda environment.
@@ -15,3 +15,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 - Set the image name to `easypqp` and replace template metadata with EasyPQP details.
+
+### Fixed
+- Pin scikit-learn to 1.7.2 for EasyPQP retention time cross-validation.
